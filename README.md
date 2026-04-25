@@ -10,14 +10,14 @@
 
 ## 🎯 What I'm working on
 
-- 🔭 Currently building <My portfolio>
+- 🔭 Currently building My portfolio
 - 🌱 Next up: <Robotics | Embedded System | Fintech>
-- 🤝 Looking to collaborate on <Anything>
+- 🤝 Looking to collaborate on Anything
 
 ## 📫 How to reach me
 
-- Email: <thetpainghein99@gmail.com>
-- LinkedIn: [<Thet Paing Hein>](www.linkedin.com/in/thetpainghein29)
+- Email: thetpainghein99@gmail.com
+- LinkedIn: Thet Paing Hein www.linkedin.com/in/thetpainghein29
 
 ## ⚡ A little more about me
 
